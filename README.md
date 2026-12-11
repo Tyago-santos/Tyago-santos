@@ -190,6 +190,12 @@
 <tr>
 <td colspan="2" valign="top">
 
+<p align="center">
+  <a href="https://github.com/Tyago-santos/domino">
+    <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/domino.jpg" width="70%" alt="Domino Vittas — ranking de jogadores"/>
+  </a>
+</p>
+
 <h4 align="center">🔹 <a href="https://github.com/Tyago-santos/domino">Domino Vittas</a></h4>
 
 <p align="center">Dashboard de dominó com mesa jogável, estatísticas, ranking e duplas em tempo real.</p>
