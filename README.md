@@ -324,7 +324,7 @@ Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os
 <img src="https://img.shields.io/badge/IA_&_Agentes-0D1117?style=for-the-badge&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/LangGraph-0D1117?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agno-0D1117?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agnus-0D1117?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/CrewAI-0D1117?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/RAG-0D1117?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Prompt_Engineering-0D1117?style=for-the-badge"/>
