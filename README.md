@@ -134,36 +134,56 @@
 <tr>
 <td width="50%" valign="top">
 
-#### 🔹 [Gnosis IA](https://github.com/Tyago-santos/ia_study)
-Plataforma de estudos com Inteligência Artificial — gera materiais a partir do conteúdo do usuário.
+<a href="https://github.com/Tyago-santos/ia_study">
+  <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/gnosis.jpg" width="100%" alt="Gnosis IA — dashboard de estudos"/>
+</a>
 
-<sub><code>Node.js</code> <code>PostgreSQL</code> <code>React</code> <code>React Native</code></sub>
+<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/ia_study">Gnosis IA</a></h4>
+
+<p align="center">Plataforma de estudos com Inteligência Artificial — gera materiais a partir do conteúdo do usuário.</p>
+
+<p align="center"><sub><code>Node.js</code> <code>PostgreSQL</code> <code>React</code> <code>React Native</code></sub></p>
 
 </td>
 <td width="50%" valign="top">
 
-#### 🔹 [Polearn](https://github.com/Tyago-santos/polearn)
-Plataforma de aprendizado de idiomas com questões geradas por Inteligência Artificial.
+<a href="https://github.com/Tyago-santos/polearn">
+  <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/polearn.jpg" width="100%" alt="Polearn — ranking de idiomas"/>
+</a>
 
-<sub><code>React</code> <code>TypeScript</code> <code>Firebase</code></sub>
+<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/polearn">Polearn</a></h4>
+
+<p align="center">Plataforma de aprendizado de idiomas com questões geradas por Inteligência Artificial.</p>
+
+<p align="center"><sub><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Firebase</code></sub></p>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🔹 [Nexus CRM](https://github.com/Tyago-santos/nexus-crm)
-CRM multi-tenant com WhatsApp e agentes de IA para clientes, leads e vendas.
+<a href="https://github.com/Tyago-santos/nexus-crm">
+  <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/nexus.jpg" width="100%" alt="Nexus CRM — visão geral do negócio"/>
+</a>
 
-<sub><code>TypeScript</code> <code>Fastify</code> <code>React</code> <code>Supabase</code> <code>Gemini</code></sub>
+<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/nexus-crm">Nexus CRM</a></h4>
+
+<p align="center">CRM multi-tenant com WhatsApp e agentes de IA para clientes, leads e vendas.</p>
+
+<p align="center"><sub><code>TypeScript</code> <code>Fastify</code> <code>React</code> <code>Supabase</code> <code>Gemini</code></sub></p>
 
 </td>
 <td width="50%" valign="top">
 
-#### 🔹 [Libras IA](https://github.com/Tyago-santos/libras-ai)
-Tradutor de português para Libras com avatar 3D — fala, texto e sinais.
+<a href="https://github.com/Tyago-santos/libras-ai">
+  <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/libras.jpg" width="100%" alt="Libras IA — tradutor com avatar 3D"/>
+</a>
 
-<sub><code>TypeScript</code> <code>React Native</code> <code>Expo</code> <code>Fastify</code> <code>Gemini</code></sub>
+<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/libras-ai">Libras IA</a></h4>
+
+<p align="center">Tradutor de português para Libras com avatar 3D — fala, texto e sinais.</p>
+
+<p align="center"><sub><code>TypeScript</code> <code>React Native</code> <code>Expo</code> <code>Fastify</code> <code>Gemini</code></sub></p>
 
 </td>
 </tr>
