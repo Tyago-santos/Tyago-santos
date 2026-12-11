@@ -95,6 +95,41 @@
 
 <h2 align="center">📂 Projetos</h2>
 
+<h3 align="center">🚀 Em destaque</h3>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Tyago-santos/finassist-ai">
+  <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/finassist-ai.jpg" width="100%" alt="FinAssist AI — dashboard financeiro"/>
+</a>
+
+<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/finassist-ai">FinAssist AI</a></h4>
+
+<p align="center">Gestão financeira pessoal com dashboard, planejamento e um assistente de IA conectado aos dados reais do usuário.</p>
+
+<p align="center"><sub><code>Java 21</code> <code>Spring Boot</code> <code>Angular</code> <code>PostgreSQL</code> <code>Spring AI</code> <code>Gemini</code></sub></p>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Tyago-santos/interview-ia">
+  <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/interview-ai.jpg" width="100%" alt="InterviewAI — painel de preparação"/>
+</a>
+
+<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/interview-ia">InterviewAI</a></h4>
+
+<p align="center">Simulador de entrevistas técnicas e comportamentais com IA: analisa o currículo, conduz a entrevista e avalia as respostas.</p>
+
+<p align="center"><sub><code>React</code> <code>TypeScript</code> <code>Fastify</code> <code>FastAPI</code> <code>Gemini</code> <code>Pinecone</code></sub></p>
+
+</td>
+</tr>
+</table>
+
+<h3 align="center">📁 Mais projetos</h3>
+
 <table align="center">
 <tr>
 <td width="50%" valign="top">
