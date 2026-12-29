@@ -222,10 +222,16 @@
 
 Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os **meus projetos**. Ela responde perguntas sobre minha experiência, tecnologias e repositórios — e traz os links diretos de cada projeto.
 
+👉 **Clique no botão abaixo para abrir o chat em uma página** — é só clicar e conversar com a IA direto no navegador.
+
 <p align="left">
   <a href="https://tyago-santos.github.io/tiago-ai/#/chat" target="_blank">
-    <img src="https://img.shields.io/badge/💬_Conversar_com_a_IA-00ff00?style=for-the-badge&logo=googlegemini&logoColor=0d1117" alt="Conversar com o Tiago AI"/>
+    <img src="https://img.shields.io/badge/💬_ABRIR_O_TIAGO_AI_%E2%86%92_CONVERSAR_AGORA-00ff00?style=for-the-badge&logo=googlegemini&logoColor=0d1117" alt="Abrir o Tiago AI — conversar agora" height="46"/>
   </a>
+</p>
+
+<p align="left">
+  <sub>🔗 Ou acesse direto: <a href="https://tyago-santos.github.io/tiago-ai/#/chat" target="_blank"><b>tyago-santos.github.io/tiago-ai</b></a></sub>
 </p>
 
 <sub>
