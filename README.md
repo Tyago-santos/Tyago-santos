@@ -303,6 +303,7 @@ Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os
 <h3 align="center">🗄️ Banco de dados</h3>
 
 <p align="center">
+<img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1"/>
 <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1"/>
 <img src="https://img.shields.io/badge/Redis-0D1117?style=for-the-badge&logo=redis&logoColor=DC382D"/>
@@ -343,6 +344,27 @@ Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os
 <img src="https://img.shields.io/badge/CI%2FCD-0D1117?style=for-the-badge&logo=githubactions&logoColor=white"/>
 <img src="https://img.shields.io/badge/Cloudflare-0D1117?style=for-the-badge&logo=cloudflare&logoColor=F38020"/>
 <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/cards/dokploy.svg" alt="Dokploy"/>
+</p>
+
+</td>
+</tr>
+<tr>
+<td colspan="2">&nbsp;</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<h3 align="center">🧪 QA</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Vitest-0D1117?style=for-the-badge&logo=vitest&logoColor=6E9F18"/>
+<img src="https://img.shields.io/badge/Jest-0D1117?style=for-the-badge&logo=jest&logoColor=C21325"/>
+<img src="https://img.shields.io/badge/Supertest-0D1117?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Pytest-0D1117?style=for-the-badge&logo=pytest&logoColor=0A9EDC"/>
+<img src="https://img.shields.io/badge/JUnit_5-0D1117?style=for-the-badge&logo=junit5&logoColor=white"/>
+<img src="https://img.shields.io/badge/Testcontainers-0D1117?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Testes_Unitários-0D1117?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Testes_de_Integração-0D1117?style=for-the-badge"/>
 </p>
 
 </td>
