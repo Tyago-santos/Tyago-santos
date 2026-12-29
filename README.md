@@ -338,6 +338,7 @@ Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os
 <img src="https://img.shields.io/badge/Agno-0D1117?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/CrewAI-0D1117?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/RAG-0D1117?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Embeddings-0D1117?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Prompt_Engineering-0D1117?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MCP-0D1117?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Orquestração_de_Agentes-0D1117?style=for-the-badge"/>
