@@ -220,13 +220,15 @@
 <tr>
 <td width="55%" valign="top">
 
-Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os **meus projetos**. Ela responde perguntas sobre minha experiência, tecnologias e repositórios — e traz os links diretos de cada projeto.
+Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os **meus projetos**.
 
-👉 **Clique no botão abaixo para abrir o chat em uma página** — é só clicar e conversar com a IA direto no navegador.
+- 💬 **Pergunte o que quiser** sobre minha trajetória e tecnologias
+- 🔗 **Receba links diretos** de cada projeto
+- ⚡ **Sem instalar nada** — funciona direto no navegador
 
 <p align="left">
   <a href="https://tyago-santos.github.io/tiago-ai/#/chat" target="_blank">
-    <img src="https://img.shields.io/badge/💬_ABRIR_O_TIAGO_AI_%E2%86%92_CONVERSAR_AGORA-00ff00?style=for-the-badge&logo=googlegemini&logoColor=0d1117" alt="Abrir o Tiago AI — conversar agora" height="46"/>
+    <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/cards/botao-tiago-ai.svg" width="380" alt="Conversar com o Tiago AI — abrir o chat"/>
   </a>
 </p>
 
@@ -234,17 +236,18 @@ Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os
   <sub>🔗 Ou acesse direto: <a href="https://tyago-santos.github.io/tiago-ai/#/chat" target="_blank"><b>tyago-santos.github.io/tiago-ai</b></a></sub>
 </p>
 
-<sub>
-<img src="https://img.shields.io/badge/Gemini_API-0D1117?style=for-the-badge&logo=googlegemini&logoColor=4285F4" alt="Gemini API"/>
-<img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js"/>
-<img src="https://img.shields.io/badge/GitHub_Pages-0D1117?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages"/>
-</sub>
+<p align="left">
+  <sub><b>⚙️ Construído com</b></sub><br/>
+  <img src="https://img.shields.io/badge/Gemini_API-0D1117?style=for-the-badge&logo=googlegemini&logoColor=4285F4" alt="Gemini API"/>
+  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/GitHub_Pages-0D1117?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages"/>
+</p>
 
 </td>
-<td width="45%" align="center">
+<td width="45%" align="center" valign="middle">
 
-<a href="https://tyago-santos.github.io/tiago-ai/#/chat">
+<a href="https://tyago-santos.github.io/tiago-ai/#/chat" target="_blank">
   <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/cards/tiago-ai.svg" width="340" alt="Tiago AI — assistente virtual"/>
 </a>
 
