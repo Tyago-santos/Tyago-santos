@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tiago-santos-b10165376/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:xlzthyago@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://wa.me/557781583269" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
-  <a href="https://portfolio-tiago-kjf4.onrender.com" target="_blank"><img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/></a>
+  <a href="https://www.linkedin.com/in/tiago-santos-b10165376/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:xlzthyago@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="https://wa.me/557781583269" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+  <a href="https://portfolio-tiago-kjf4.onrender.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/></a>
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@
 🚀 Em busca de <b>oportunidades como desenvolvedor Full Stack / IA</b>.
 
 <p align="left">
-  <a href="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/curriculo_tiago_ful_stack.pdf" download="curriculo_tiago.pdf">
+  <a href="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/curriculo_tiago_ful_stack.pdf" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/⬇️_Baixar_Currículo-1f6feb?style=for-the-badge" alt="Baixar Currículo"/>
   </a>
 </p>
@@ -101,11 +101,11 @@
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Tyago-santos/finassist-ai">
+<a href="https://github.com/Tyago-santos/finassist-ai" target="_blank" rel="noopener noreferrer">
   <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/finassist-ai.jpg" width="100%" alt="FinAssist AI — dashboard financeiro"/>
 </a>
 
-<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/finassist-ai">FinAssist AI</a></h4>
+<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/finassist-ai" target="_blank" rel="noopener noreferrer">FinAssist AI</a></h4>
 
 <p align="center">Gestão financeira pessoal com dashboard, planejamento e um assistente de IA conectado aos dados reais do usuário.</p>
 
@@ -114,11 +114,11 @@
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Tyago-santos/interview-ia">
+<a href="https://github.com/Tyago-santos/interview-ia" target="_blank" rel="noopener noreferrer">
   <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/interview-ai.jpg" width="100%" alt="InterviewAI — painel de preparação"/>
 </a>
 
-<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/interview-ia">InterviewAI</a></h4>
+<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/interview-ia" target="_blank" rel="noopener noreferrer">InterviewAI</a></h4>
 
 <p align="center">Simulador de entrevistas técnicas e comportamentais com IA: analisa o currículo, conduz a entrevista e avalia as respostas.</p>
 
@@ -134,11 +134,11 @@
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Tyago-santos/ia_study">
+<a href="https://github.com/Tyago-santos/ia_study" target="_blank" rel="noopener noreferrer">
   <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/gnosis.jpg" width="100%" alt="Gnosis IA — dashboard de estudos"/>
 </a>
 
-<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/ia_study">Gnosis IA</a></h4>
+<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/ia_study" target="_blank" rel="noopener noreferrer">Gnosis IA</a></h4>
 
 <p align="center">Plataforma de estudos com Inteligência Artificial — gera materiais a partir do conteúdo do usuário.</p>
 
@@ -147,11 +147,11 @@
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Tyago-santos/polearn">
+<a href="https://github.com/Tyago-santos/polearn" target="_blank" rel="noopener noreferrer">
   <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/polearn.jpg" width="100%" alt="Polearn — ranking de idiomas"/>
 </a>
 
-<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/polearn">Polearn</a></h4>
+<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/polearn" target="_blank" rel="noopener noreferrer">Polearn</a></h4>
 
 <p align="center">Plataforma de aprendizado de idiomas com questões geradas por Inteligência Artificial.</p>
 
@@ -162,11 +162,11 @@
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Tyago-santos/nexus-crm">
+<a href="https://github.com/Tyago-santos/nexus-crm" target="_blank" rel="noopener noreferrer">
   <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/nexus.jpg" width="100%" alt="Nexus CRM — visão geral do negócio"/>
 </a>
 
-<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/nexus-crm">Nexus CRM</a></h4>
+<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/nexus-crm" target="_blank" rel="noopener noreferrer">Nexus CRM</a></h4>
 
 <p align="center">CRM multi-tenant com WhatsApp e agentes de IA para clientes, leads e vendas.</p>
 
@@ -175,11 +175,11 @@
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Tyago-santos/libras-ai">
+<a href="https://github.com/Tyago-santos/libras-ai" target="_blank" rel="noopener noreferrer">
   <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/libras.jpg" width="100%" alt="Libras IA — tradutor com avatar 3D"/>
 </a>
 
-<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/libras-ai">Libras IA</a></h4>
+<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/libras-ai" target="_blank" rel="noopener noreferrer">Libras IA</a></h4>
 
 <p align="center">Tradutor de português para Libras com avatar 3D — fala, texto e sinais.</p>
 
@@ -191,12 +191,12 @@
 <td colspan="2" valign="top">
 
 <p align="center">
-  <a href="https://github.com/Tyago-santos/domino">
+  <a href="https://github.com/Tyago-santos/domino" target="_blank" rel="noopener noreferrer">
     <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/projects/domino.jpg" width="70%" alt="Domino Vittas — ranking de jogadores"/>
   </a>
 </p>
 
-<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/domino">Domino Vittas</a></h4>
+<h4 align="center">🔹 <a href="https://github.com/Tyago-santos/domino" target="_blank" rel="noopener noreferrer">Domino Vittas</a></h4>
 
 <p align="center">Dashboard de dominó com mesa jogável, estatísticas, ranking e duplas em tempo real.</p>
 
@@ -207,7 +207,7 @@
 </table>
 
 <p align="center">
-  <a href="https://github.com/Tyago-santos?tab=repositories">
+  <a href="https://github.com/Tyago-santos?tab=repositories" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Ver_todos_os_34_repositórios-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
@@ -227,13 +227,13 @@ Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os
 - ⚡ **Sem instalar nada** — funciona direto no navegador
 
 <p align="left">
-  <a href="https://tyago-santos.github.io/tiago-ai/#/chat" target="_blank">
+  <a href="https://tyago-santos.github.io/tiago-ai/#/chat" target="_blank" rel="noopener noreferrer">
     <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/cards/botao-tiago-ai.svg" width="380" alt="Conversar com o Tiago AI — abrir o chat"/>
   </a>
 </p>
 
 <p align="left">
-  <sub>🔗 Ou acesse direto: <a href="https://tyago-santos.github.io/tiago-ai/#/chat" target="_blank"><b>tyago-santos.github.io/tiago-ai</b></a></sub>
+  <sub>🔗 Ou acesse direto: <a href="https://tyago-santos.github.io/tiago-ai/#/chat" target="_blank" rel="noopener noreferrer"><b>tyago-santos.github.io/tiago-ai</b></a></sub>
 </p>
 
 <p align="left">
@@ -247,7 +247,7 @@ Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os
 </td>
 <td width="45%" align="center" valign="middle">
 
-<a href="https://tyago-santos.github.io/tiago-ai/#/chat" target="_blank">
+<a href="https://tyago-santos.github.io/tiago-ai/#/chat" target="_blank" rel="noopener noreferrer">
   <img src="https://raw.githubusercontent.com/Tyago-santos/Tyago-santos/main/.github/cards/tiago-ai.svg" width="340" alt="Tiago AI — assistente virtual"/>
 </a>
 
