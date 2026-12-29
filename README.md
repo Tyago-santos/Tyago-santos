@@ -359,6 +359,7 @@ Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os
 <p align="center">
 <img src="https://img.shields.io/badge/Vitest-0D1117?style=for-the-badge&logo=vitest&logoColor=6E9F18"/>
 <img src="https://img.shields.io/badge/Jest-0D1117?style=for-the-badge&logo=jest&logoColor=C21325"/>
+<img src="https://img.shields.io/badge/Playwright-0D1117?style=for-the-badge&logo=playwright&logoColor=2EAD33"/>
 <img src="https://img.shields.io/badge/Supertest-0D1117?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Pytest-0D1117?style=for-the-badge&logo=pytest&logoColor=0A9EDC"/>
 <img src="https://img.shields.io/badge/JUnit_5-0D1117?style=for-the-badge&logo=junit5&logoColor=white"/>
