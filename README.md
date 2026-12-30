@@ -284,9 +284,53 @@ Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os
 <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/Angular-0D1117?style=for-the-badge&logo=angular&logoColor=DD0031"/>
 <img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 </p>
 
+</td>
+</tr>
+<tr>
+<td colspan="2">&nbsp;</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">📱 Mobile — React Native &amp; Expo</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
+<img src="https://img.shields.io/badge/Expo-0D1117?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/>
+<img src="https://img.shields.io/badge/Expo_Router-0D1117?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Router"/>
+<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/styled--components-0D1117?style=for-the-badge&logo=styled-components&logoColor=white" alt="styled-components"/>
+<img src="https://img.shields.io/badge/Zustand-0D1117?style=for-the-badge" alt="Zustand"/>
+<img src="https://img.shields.io/badge/Firebase-0D1117?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase"/>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🧩 Módulos Expo &amp; libs nativas</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Expo_Audio-0D1117?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Audio"/>
+<img src="https://img.shields.io/badge/Expo_Video-0D1117?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Video"/>
+<img src="https://img.shields.io/badge/Expo_File_System-0D1117?style=for-the-badge&logo=expo&logoColor=white" alt="Expo File System"/>
+<img src="https://img.shields.io/badge/Expo_Font-0D1117?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Font"/>
+<img src="https://img.shields.io/badge/Expo_Linear_Gradient-0D1117?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Linear Gradient"/>
+<img src="https://img.shields.io/badge/Expo_Vector_Icons-0D1117?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Vector Icons"/>
+<img src="https://img.shields.io/badge/Expo_Status_Bar-0D1117?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Status Bar"/>
+<img src="https://img.shields.io/badge/Expo_Blur-0D1117?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Blur"/>
+<img src="https://img.shields.io/badge/React_Native_SVG-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native SVG"/>
+<img src="https://img.shields.io/badge/React_Native_Screens-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native Screens"/>
+<img src="https://img.shields.io/badge/Safe_Area_Context-0D1117?style=for-the-badge" alt="Safe Area Context"/>
+<img src="https://img.shields.io/badge/DateTimePicker-0D1117?style=for-the-badge" alt="DateTimePicker"/>
+</p>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+  <sub>📲 Apps mobile: <a href="https://github.com/Tyago-santos/libras-ai" target="_blank" rel="noopener noreferrer"><b>Libras IA</b></a> • <a href="https://github.com/Tyago-santos/lma-mobile" target="_blank" rel="noopener noreferrer"><b>LMA Mobile</b></a></sub>
 </td>
 </tr>
 <tr>
