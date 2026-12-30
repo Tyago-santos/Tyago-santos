@@ -292,21 +292,6 @@ Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os
 <td colspan="2">&nbsp;</td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-
-<h3 align="center">📱 Mobile</h3>
-
-<p align="center">
-<img src="https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
-<img src="https://img.shields.io/badge/Expo-0D1117?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/>
-</p>
-
-</td>
-</tr>
-<tr>
-<td colspan="2">&nbsp;</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <h3 align="center">⚙️ Back-end</h3>
@@ -381,7 +366,17 @@ Converse com uma **Inteligência Artificial** para saber mais sobre **mim** e os
 <td colspan="2">&nbsp;</td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+<h3 align="center">📱 Mobile</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
+<img src="https://img.shields.io/badge/Expo-0D1117?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/>
+</p>
+
+</td>
+<td width="50%" valign="top">
 
 <h3 align="center">🧪 QA</h3>
 
